@@ -125,10 +125,6 @@ A tiny interactive stress-buster for your 30-second break.
 > Distributed identity and access-management platform providing secure authentication and authorization for backend services.
 `Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Redis` `Docker`
 
-### 🌉 SkillBridge
-> Interactive skill-visualization platform that maps candidate skills to supporting evidence and presents them through a recruiter-focused interface.
-`React` `Vite` `JavaScript` `CSS` `Lucide React` `Netlify` `GitHub`
-
 ---
 
 ## 🎯 Current Focus
