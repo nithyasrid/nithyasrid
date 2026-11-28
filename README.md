@@ -20,10 +20,7 @@ An engineer by discipline, a TEDx speaker by experience, a storyteller by curios
 
 ### 📈 Data Analytics & BI
 
-![Power BI](https://shields.io)
-![Microsoft Excel](https://shields.io)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://shields.io)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 📊 Data Engineering
