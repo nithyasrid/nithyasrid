@@ -1,12 +1,7 @@
 # Hi, I'm Nithya Sri D
 
 ### Software Engineer • Data Engineering Principle • AI Upskiller • Emerging Tech Learner
-
-Java Full Stack → Data Engineering → AI & Agentic Systems → Emerging Tech
-
-I build backend systems, data platforms, and AI-powered applications
-with a focus on scalable architecture, intelligent automation, and
-real-world engineering problems.
+Data Analysis → Data Engineering → AI & Agentic Systems → Emerging Tech
 
 An engineer by discipline, a TEDx speaker by experience, a storyteller by curiosity, and a lifelong learner by choice.
 ---
@@ -20,9 +15,7 @@ An engineer by discipline, a TEDx speaker by experience, a storyteller by curios
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### ⚙️ Backend
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### 📊 Data Engineering
@@ -70,7 +63,6 @@ An engineer by discipline, a TEDx speaker by experience, a storyteller by curios
 ## 🚀 What I Build
 
 - 📊 Data Engineering & ETL Pipelines
-- ⚙️ Java Backend & Distributed Systems
 - 🔄 Event-Driven Architectures
 - 🤖 Agentic AI & LLM Applications
 - 🧠 RAG & Knowledge Graph Systems
@@ -97,44 +89,45 @@ A tiny interactive stress-buster for your 30-second break.
 
 
 ---
-
-
 ## 📌 Featured Projects
 
-### 🛒 ShopFlow
-> End-to-end e-commerce data platform processing customer, order, payment, inventory, and product events across real-time and batch workflows.
-`Java` `Python` `SQL` `Spring Boot` `PostgreSQL` `Kafka` `Spark` `Airflow` `BigQuery`
+### 📊 Data Analytics & BI
 
-### 🚚 CargoPulse 2.0
-> Supply-chain intelligence platform processing shipment, inventory, warehouse, fleet, and delivery events through batch and streaming pipelines.
-`Java` `Python` `SQL` `Spring Boot` `PostgreSQL` `Kafka` `Spark` `Airflow` `BigQuery` `Docker`
+#### 📈 RevenueIQ 360
+> Business and customer retention analytics platform uncovering revenue drivers, profit margins, and churn trends across 12,000 retail transactions.
+`Python` `Pandas` `PostgreSQL` `SQL` `Power BI` `DAX` `Streamlit`
 
-### 🏥 MediTrust
-> Healthcare data reliability platform designed to identify duplicate, missing, invalid, and inconsistent records for safer hospital operations.
-`Java` `Python` `SQL` `Spring Boot` `PostgreSQL` `Kafka` `Spark` `Airflow` `BigQuery`
-
-### ⚡ FlashScale
-> High-concurrency flash-sale platform designed to handle limited inventory and simultaneous purchase requests reliably.
-`Java 21` `Spring Boot` `PostgreSQL` `Redis` `Kafka` `Docker` `JUnit` `Mockito`
-
-### 🔄 EventMesh
-> Distributed job-execution platform for asynchronous task submission, worker coordination, execution, and monitoring.
-`Java 21` `Spring Boot` `Kafka` `PostgreSQL` `Docker` `JUnit` `Mockito`
-
-### 🔐 Sentinel
-> Distributed identity and access-management platform providing secure authentication and authorization for backend services.
-`Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Redis` `Docker`
+#### 🚚 CargoPulse (Analytics)
+> Supply chain telemetry audit and latency analysis across 150 shipment events, achieving 97.33% clean reporting accuracy through automated schema validation.
+`SQL` `PostgreSQL` `Python` `Pandas` `Data Cleaning`
 
 ---
 
-## 🎯 Current Focus
-**Java Full Stack / SDE**
+### ⚙️ Data & Backend Engineering
 
-Java → HTML/CSS/JavaScript → Spring Boot → REST APIs → JPA/Hibernate → PostgreSQL → Kafka → System Design
+#### 🛒 ShopFlow
+> End-to-end e-commerce data platform and fault-tolerant REST API ETL pipeline processing customer, order, payment, and inventory events into a star schema.
+`Python` `SQL` `PostgreSQL` 
 
-**Data Engineering**
+#### 🌐 CargoPulse 2.0
+> Real-time and batch supply-chain intelligence platform processing shipment, warehouse, and fleet telemetry through distributed streaming pipelines.
+ `Python` `SQL` `PostgreSQL` 
 
-Python → SQL → Spark → Kafka → Airflow → Cloud → Data Architecture
+#### 🏥 MediTrust
+> Healthcare data reliability platform designed to detect duplicate, missing, invalid, and inconsistent records for safer hospital operations.
+`Java` `Python` `SQL` `Spring Boot` `PostgreSQL` `Kafka` `Spark` `Airflow` `BigQuery`
+
+#### ⚡ FlashScale
+> High-concurrency flash-sale backend engineered to handle limited inventory and simultaneous purchase requests reliably.
+`Java 21` `Spring Boot` `PostgreSQL` `Redis` `Kafka` `Docker` `JUnit` `Mockito`
+
+#### 🔄 EventMesh
+> Distributed job-execution platform for asynchronous task submission, worker coordination, execution, and monitoring.
+`Java 21` `Spring Boot` `Kafka` `PostgreSQL` `Docker` `JUnit` `Mockito`
+
+#### 🔐 Sentinel
+> Distributed identity and access-management platform providing secure authentication and authorization for backend microservices.
+`Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Redis` `Docker`
 
 ---
 
