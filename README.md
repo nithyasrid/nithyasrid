@@ -1,6 +1,6 @@
 # Hi, I'm Nithya Sri D
 
-### Software Engineer • Data Engineering Principle • AI Upskiller • Emerging Tech Learner
+### Engineer • Data Engineering Principle • AI Upskiller • Emerging Tech Learner
 Data Analysis → Data Engineering → AI & Agentic Systems → Emerging Tech
 
 An engineer by discipline, a TEDx speaker by experience, a storyteller by curiosity, and a lifelong learner by choice.
