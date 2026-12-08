@@ -1,7 +1,7 @@
 # Hi, I'm Nithya Sri D
 
 ### Engineer • Data Engineering Principle • AI Upskiller • Emerging Tech Learner
-Data Analysis → Data Engineering → AI & Agentic Systems → Emerging Tech
+Software & Data Engineering → AI & Agentic Systems → Emerging Tech
 
 An engineer by discipline, a TEDx speaker by experience, a storyteller by curiosity, and a lifelong learner by choice.
 ---
@@ -20,7 +20,7 @@ An engineer by discipline, a TEDx speaker by experience, a storyteller by curios
 
 ### 📈 Data Analytics & BI
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 📊 Data Engineering
@@ -60,7 +60,6 @@ An engineer by discipline, a TEDx speaker by experience, a storyteller by curios
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-78C257?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
@@ -138,9 +137,9 @@ A tiny interactive stress-buster for your 30-second break.
 
 ## 🏆 Achievements
 
-- 🎤 TEDx Speaker
-- 🥇 Advanced Level Winner — PyExpo24 - Received ₹15,000 cash price.
-
+-  TEDx Speaker
+-  Advanced Level Winner — PyExpo24 - Received ₹15,000 cash price.
+-  Published 8 Technical Guides
 ---
 
 ## 🎓 Education
