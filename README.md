@@ -141,7 +141,7 @@ A tiny interactive stress-buster for your 30-second break.
 ## 🏆 Achievements
 
 -  TEDx Speaker
--  Advanced Level Winner — PyExpo24 - Received ₹15,000 cash price.
+-  Advanced Level Winner — PyExpo24 - Received ₹15,000 cash prize.
 -  Published 8 Technical Guides
 ---
 
