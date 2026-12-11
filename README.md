@@ -76,9 +76,7 @@ An engineer by discipline, a TEDx speaker by experience, a storyteller by curios
 - 🗄️ Data Platforms & Analytics Systems
 
 ---
-##  Your Complementary
 
-After all the Java, Kafka, Spark, Spring Boot and system design...
 
 Here's something that doesn't require debugging.
 
