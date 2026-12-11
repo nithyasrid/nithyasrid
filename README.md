@@ -8,7 +8,7 @@ TEDx speaker and engineering undergraduate building reliable data pipelines, eve
 
 ---
 
-## ⚡ Tech Stack (T-Shaped Overview)
+## ⚡ Tech Stack 
 
 ### 🎯 Core Focus — Data Engineering & Analytics
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
