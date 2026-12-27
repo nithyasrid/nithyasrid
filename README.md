@@ -64,25 +64,10 @@ TEDx speaker and engineering undergraduate building reliable data pipelines, eve
 
 ---
 
-### ⚙️ Distributed Backend & Platform Engineering
-
-#### [⚡ FlashScale — High-Concurrency Inventory Reservation Engine](https://github.com/nithyasrid/FlashScale-Distributed-Flash-Sale-Inventory-Reservation-Platform)
-> High-concurrency flash-sale backend built to prevent overselling under simultaneous purchase bursts using distributed locking and event queues.  
-`Java 21` `Spring Boot` `PostgreSQL` `Redis` `Kafka` `Docker` `JUnit` `Mockito`
-
-#### [🔄 EventMesh — Asynchronous Distributed Job Execution](https://github.com/nithyasrid/Eventmesh)
-> Event-driven task submission and worker coordination platform supporting asynchronous job execution, retries, and status monitoring.  
-`Java 21` `Spring Boot` `Kafka` `PostgreSQL` `Docker` `JUnit` `Mockito`
-
-#### [🔐 Sentinel — Microservices Identity & Access Management](https://github.com/nithyasrid/Sentinel-Distributed-Identity-Access-Management-Platform)
-> Centralized authentication and role-based authorization service for distributed microservices using stateless tokens and session caching.  
-`Java 21` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Redis` `Docker`
-
----
 
 ### 🤖 AI & Data Reliability Systems
 
-#### [📄 DocuPulse 2.0 — Agentic AI & Local Data Engineering Workflows](https://github.com/nithyasrid)
+#### [📄 VectorDoc — Agentic AI & Local Data Engineering Workflows](https://github.com/nithyasrid)
 > Document intelligence and agentic workflow experiments combining structured extraction, local LLM pipelines, and retrieval-augmented reasoning.  
 `Python` `LangChain` `LangGraph` `RAG`
 *(Update link above to your exact `DocuPulse-2.0` repository URL)*
